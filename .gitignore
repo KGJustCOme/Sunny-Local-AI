@@ -12,3 +12,16 @@ __pycache__/
 node_modules/
 .cache/
 logs/
+
+# Datos locales y privados
+*.db
+*.sqlite
+*.sqlite3
+
+# Copias de seguridad locales
+12_BACKUPS/*
+!12_BACKUPS/BACKUP_POLICY.md
+
+# Copias antiguas de código
+**/main_before_*.py
+**/*_before_*.py

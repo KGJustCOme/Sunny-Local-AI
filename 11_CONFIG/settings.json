@@ -5,5 +5,11 @@
   "memory_enabled": true,
   "voice_enabled": true,
   "computer_control_enabled": false,
-  "require_confirmation": true
+  "require_confirmation": true,
+  "voice": {
+    "whisper_model_path": "",
+    "piper_executable": "",
+    "piper_model_path": "",
+    "record_seconds": 5
+  }
 }
