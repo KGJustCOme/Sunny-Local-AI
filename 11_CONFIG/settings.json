@@ -1,0 +1,9 @@
+{
+  "app_name": "Sunny",
+  "language": "es",
+  "offline_mode": true,
+  "memory_enabled": true,
+  "voice_enabled": true,
+  "computer_control_enabled": false,
+  "require_confirmation": true
+}
